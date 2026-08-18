@@ -1,0 +1,94 @@
+{
+  "services": [
+    {
+      "id": "web-apps",
+      "icon": "⚡",
+      "title": "Web Applications",
+      "desc": "High-performance React, Next.js, and full-stack applications with real-time capabilities and enterprise-grade architecture."
+    },
+    {
+      "id": "immersive",
+      "icon": "🎮",
+      "title": "3D & Immersive",
+      "desc": "WebGL-powered interactive experiences, product configurators, and immersive 3D environments using Three.js and WebXR."
+    },
+    {
+      "id": "mobile",
+      "icon": "📱",
+      "title": "Mobile Development",
+      "desc": "Cross-platform native apps with React Native and Flutter — one codebase, every platform, zero compromises."
+    },
+    {
+      "id": "cloud",
+      "icon": "☁",
+      "title": "Cloud & DevOps",
+      "desc": "AWS, GCP, and Azure infrastructure automation. CI/CD pipelines, containerization, and serverless architectures."
+    },
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "AI Integration",
+      "desc": "Machine learning models, NLP pipelines, and AI-powered features seamlessly integrated into your existing products."
+    },
+    {
+      "id": "design",
+      "icon": "🎨",
+      "title": "UI/UX Design",
+      "desc": "Research-driven design systems, interactive prototypes, and pixel-perfect interfaces that users actually love."
+    }
+  ],
+  "projects": [
+    {
+      "id": "voxel",
+      "title": "Voxel Commerce",
+      "desc": "3D product visualization platform with real-time AR try-on",
+      "tags": ["Three.js", "React", "WebXR"],
+      "class": "t1",
+      "icon": "🏗"
+    },
+    {
+      "id": "datapulse",
+      "title": "DataPulse",
+      "desc": "Real-time analytics dashboard processing 50M events daily",
+      "tags": ["Next.js", "WebSocket", "D3"],
+      "class": "t2",
+      "icon": "📊"
+    },
+    {
+      "id": "ecotrack",
+      "title": "EcoTrack Pro",
+      "desc": "Carbon footprint monitoring SaaS for enterprise sustainability",
+      "tags": ["Vue.js", "Node", "AWS"],
+      "class": "t3",
+      "icon": "🌿"
+    },
+    {
+      "id": "sonicwave",
+      "title": "SonicWave",
+      "desc": "AI-powered music collaboration platform with spatial audio",
+      "tags": ["WebAudio", "ML", "P2P"],
+      "class": "t4",
+      "icon": "🎵"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Webrostecho transformed our entire digital presence. The 3D product viewer alone increased our conversion rate by 340%. Absolute game-changers.",
+      "author": "Amara Kenji",
+      "role": "CTO, VoxelPay",
+      "initials": "AK"
+    },
+    {
+      "quote": "Their cloud architecture handles our peak traffic of 2M concurrent users without breaking a sweat. The team's technical depth is unmatched.",
+      "author": "Riku Lindström",
+      "role": "VP Engineering, StreamCore",
+      "initials": "RL"
+    },
+    {
+      "quote": "From ideation to launch in 8 weeks. The speed and quality of delivery exceeded every expectation we had. Already planning our next project together.",
+      "author": "Sofia Petrova",
+      "role": "Founder, NeonLabs",
+      "initials": "SP"
+    }
+  ]
+}
